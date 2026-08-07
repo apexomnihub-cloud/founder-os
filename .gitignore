@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Large source zip archives
+APEX-OmniHub-main*.zip
+Armageddon-Core-main*.zip
+DueRadar-main*.zip
+FLOWBills-main*.zip
+GamePoint-main*.zip
+aSpiral-main*.zip
+apex-codebase-rescue*.zip
+apex-iqtest-main*.zip
+autorep-ai-console-main*.zip
+flowc-main*.zip
+jubeeloveai-main*.zip
+keepsafe-main*.zip
+lampstand-main*.zip
+piano-arcade-main*.zip
+playmoney-main*.zip
+robuxminerpro-main*.zip
+sbbl-hq-main*.zip
+trutalk-main*.zip
+
+receipts/test/temp/

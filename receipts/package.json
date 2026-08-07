@@ -1,0 +1,31 @@
+{
+  "name": "unproven",
+  "version": "0.1.0",
+  "description": "Your app says it worked. Prove it.",
+  "main": "dist/src/cli.js",
+  "bin": {
+    "unproven": "bin/unproven.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "static-analysis",
+    "react",
+    "nextjs",
+    "typescript",
+    "supabase"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  }
+}

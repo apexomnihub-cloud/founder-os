@@ -1,0 +1,6 @@
+src/
+test/
+fixtures/
+tsconfig.json
+*.log
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "name": "ship-ready-validation",
+  "version": "1.0.0",
+  "description": "Validates any product surface — UI screen, API, CLI, agent or chat flow, dashboard, or document — the way a real first-time user would experience it, then issues a GO, NO-GO, or BLOCKED decision backed by evidence. Use when asked to audit, certify, harden, rescue, release-gate, or \"test like a user\" a feature, screen, endpoint, modal, or flow, or to write a go/no-go report. Does not cover isolated unit-level code review with no user-facing surface.",
+  "license": "Commercial — see LICENSE.md",
+  "spec": "agent-skills-open-format",
+  "runtime": "vendor-agnostic — open Agent Skills (.skill) format; portable to any compatible agent runtime",
+  "install": {
+    "claude_code_project": "cp -r ship-ready-validation/ .claude/skills/",
+    "claude_code_user": "cp -r ship-ready-validation/ ~/.claude/skills/",
+    "claude_ai_upload": "zip -r ship-ready-validation.zip ship-ready-validation/ && upload via Settings → Capabilities"
+  },
+  "triggers": [
+    "audit", "certify", "harden", "rescue", "release-gate",
+    "test like a user", "go/no-go", "ship-ready", "validate",
+    "go no go", "user acceptance", "ship gate", "qa this"
+  ]
+}
